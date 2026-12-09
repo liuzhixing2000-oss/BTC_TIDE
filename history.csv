@@ -983,3 +983,4 @@ latest_check_time_utc,latest_candle_time_utc,symbol,latest_price,regime_1h,recen
 2026-12-07T11:24:51.908535+00:00,2026-12-07 11:15:00+00:00,BTC-USD,47608.94,downtrend,0,NO SIGNAL,No valid model signal is present.,,,
 2026-12-08T01:51:35.980927+00:00,2026-12-08 01:45:00+00:00,BTC-USD,46801.33,downtrend,2,ACTIVE BUT LATE,Forward testing only.,2026-12-07 14:30:00+00:00,46595.57,2026-12-08 08:30:00+00:00
 2026-12-08T13:05:00.498590+00:00,2026-12-08 13:00:00+00:00,BTC-USD,47548.31,downtrend,0,NO SIGNAL,No valid model signal is present.,,,
+2026-12-09T00:03:16.905139+00:00,2026-12-09 00:00:00+00:00,BTC-USD,47383.43,downtrend,1,ACTIVE BUT LATE,Forward testing only.,2026-12-08 15:15:00+00:00,46661.64,2026-12-09 09:15:00+00:00
