@@ -1,13 +1,10 @@
 {
-  "latest_check_time_utc": "2026-12-09T00:03:16.905139+00:00",
-  "latest_candle_time_utc": "2026-12-09 00:00:00+00:00",
+  "latest_check_time_utc": "2026-12-09T11:08:52.130112+00:00",
+  "latest_candle_time_utc": "2026-12-09 11:00:00+00:00",
   "symbol": "BTC-USD",
-  "latest_price": 47383.43,
+  "latest_price": 48588.36,
   "regime_1h": "downtrend",
-  "recent_signal_count_18h": 1,
-  "status": "ACTIVE BUT LATE",
-  "note": "Forward testing only.",
-  "signal_time_utc": "2026-12-08 15:15:00+00:00",
-  "entry_price": 46661.64,
-  "planned_exit_time_utc": "2026-12-09 09:15:00+00:00"
+  "recent_signal_count_18h": 0,
+  "status": "NO SIGNAL",
+  "note": "No valid model signal is present."
 }
