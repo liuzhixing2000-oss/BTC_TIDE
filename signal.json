@@ -1,8 +1,8 @@
 {
-  "latest_check_time_utc": "2026-12-25T19:44:32.718394+00:00",
-  "latest_candle_time_utc": "2026-12-25 19:30:00+00:00",
+  "latest_check_time_utc": "2026-12-25T23:53:18.722823+00:00",
+  "latest_candle_time_utc": "2026-12-25 23:45:00+00:00",
   "symbol": "BTC-USD",
-  "latest_price": 49425.58,
+  "latest_price": 49901.57,
   "regime_1h": "not_downtrend",
   "recent_signal_count_18h": 1,
   "status": "NO SIGNAL",
